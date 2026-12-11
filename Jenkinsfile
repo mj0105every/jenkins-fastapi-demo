@@ -157,7 +157,7 @@ ls -lh dist/
             script {
                 if (params.BUILD_PACKAGE) {
                     archiveArtifacts(
-                        artifacts: 'dist/*.zip,dist/build-info.json,reports/junit.xml',
+                        artifacts: 'reports/junit.xml',
                         fingerprint: true,
                         allowEmptyArchive: false,
                         onlyIfSuccessful: true
